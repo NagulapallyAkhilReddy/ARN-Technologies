@@ -72,8 +72,6 @@ The design focuses on:
 - homecontent.json
 - public/
 - dist/
-
-- 
 ---
 
 ## ⚠️ Private Notice
@@ -86,7 +84,7 @@ If you need access for hiring or review purposes, please contact me directly.
 ## 📬 Contact
 
 **Akhil Nagulapally**  
-- Frontend Developer  
-- akhilnagulapally.com
-- akhilnagulapally9@gmail.com
+Frontend Developer  
+akhilnagulapally.com
+akhilnagulapally9@gmail.com
 
