@@ -84,7 +84,8 @@ If you need access for hiring or review purposes, please contact me directly.
 ## 📬 Contact
 
 **Akhil Nagulapally**  
+akhilnagulapally9@gmail.com
 Frontend Developer  
 akhilnagulapally.com
-akhilnagulapally9@gmail.com
+
 
