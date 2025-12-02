@@ -1,4 +1,4 @@
-# 🏢 ARN Technologies — Company Website 
+# 🏢 ARN Technologies  
 
 A modern, responsive company website built using **React.js**, designed to provide clean UI, smooth navigation, and user-friendly layouts.  
 This repository is private and contains the full source code for UI components, routing, animations, and dynamic content loading.
@@ -86,7 +86,7 @@ If you need access for hiring or review purposes, please contact me directly.
 ## 📬 Contact
 
 **Akhil Nagulapally**  
-Frontend Developer  
-akhilnagulapally.com
-akhilnagulapally9@gmail.com
+- Frontend Developer  
+- akhilnagulapally.com
+- akhilnagulapally9@gmail.com
 
