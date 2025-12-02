@@ -1,0 +1,8 @@
+@import "tailwindcss";
+head link{
+  border-radius: 10px;
+}
+
+*{
+  transition: all 0.3s ease-in-out;
+}
