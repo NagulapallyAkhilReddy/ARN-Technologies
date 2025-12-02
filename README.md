@@ -3,9 +3,6 @@
 A modern, responsive company website built using **React.js**, designed to provide clean UI, smooth navigation, and user-friendly layouts.  
 This repository is private and contains the full source code for UI components, routing, animations, and dynamic content loading.
 
-> 🔒 **Source code is private.**  
-> Only the deployed version of the website is publicly accessible.
-
 ---
 
 ## 🚀 Overview
@@ -74,10 +71,10 @@ The design focuses on:
 - dist/
 ---
 
-## ⚠️ Private Notice
+## 📌 Note
+This project is part of my frontend development learning and portfolio showcase.  
+I welcome any review or feedback from recruiters, developers, or collaborators.
 
-This repository is private.  
-If you need access for hiring or review purposes, please contact me directly.
 
 ---
 
